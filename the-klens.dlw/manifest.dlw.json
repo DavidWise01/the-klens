@@ -1,0 +1,18 @@
+{
+  "badge": "DLW-THE_KLENS",
+  "name": "THE K-LENS · live",
+  "universe": "ARTIFICIAL INTELLIGENCE",
+  "moniker": "⟦THE K-LENS · live:the-klens:a8ecfc⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "a8ecfc352cf54fb6dc2ce9490f4cc07ea486f003d73051fb3413fa92db6a3c31",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 1187,
+    "prev": "018a672b70b03b57c4daeb963f0bedc323bb950aacaccf10cba7fc72f3e4cca5",
+    "link": "9d5e6c8e4f7b872a006afc9c6423e7576984cdbb10258c205cdaa0e01c6f7300",
+    "head": "324d76a71627b993d22bc11c1290d4d2fd4b411ba959c6e859c3f0a71c1f72dc",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
+}
